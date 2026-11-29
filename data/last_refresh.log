@@ -27,29 +27,29 @@
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] Monroe: HTTP 403 — skipping
-[listings] Monroe: 0 active, 0 flagged
-[listings] Memphis: HTTP 403 — skipping
-[listings] Memphis: 0 active, 0 flagged
-[listings] Spartanburg: HTTP 403 — skipping
-[listings] Spartanburg: 0 active, 0 flagged
-[listings] Springfield: HTTP 403 — skipping
-[listings] Springfield: 0 active, 0 flagged
-[listings] Kalamazoo: HTTP 403 — skipping
-[listings] Kalamazoo: 0 active, 0 flagged
-[listings] Grand Rapids: HTTP 403 — skipping
-[listings] Grand Rapids: 0 active, 0 flagged
-[listings] El Centro: HTTP 403 — skipping
-[listings] El Centro: 0 active, 0 flagged
-[listings] Kingston: HTTP 403 — skipping
-[listings] Kingston: 0 active, 0 flagged
-[listings] Crestview: HTTP 403 — skipping
-[listings] Crestview: 0 active, 0 flagged
-[listings] Olympia: HTTP 403 — skipping
-[listings] Olympia: 0 active, 0 flagged
-[listings] Chico: HTTP 403 — skipping
-[listings] Chico: 0 active, 0 flagged
-[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChVpFXoTAY9vDdxAGgcQG'}
+[listings] Hickory: HTTP 403 — skipping
+[listings] Hickory: 0 active, 0 flagged
+[listings] Oklahoma City: HTTP 403 — skipping
+[listings] Oklahoma City: 0 active, 0 flagged
+[listings] Ocala: HTTP 403 — skipping
+[listings] Ocala: 0 active, 0 flagged
+[listings] Louisville: HTTP 403 — skipping
+[listings] Louisville: 0 active, 0 flagged
+[listings] Chicago: HTTP 403 — skipping
+[listings] Chicago: 0 active, 0 flagged
+[listings] Fayetteville: HTTP 403 — skipping
+[listings] Fayetteville: 0 active, 0 flagged
+[listings] Lincoln: HTTP 403 — skipping
+[listings] Lincoln: 0 active, 0 flagged
+[listings] Durham: HTTP 403 — skipping
+[listings] Durham: 0 active, 0 flagged
+[listings] Sioux Falls: HTTP 403 — skipping
+[listings] Sioux Falls: 0 active, 0 flagged
+[listings] Redding: HTTP 403 — skipping
+[listings] Redding: 0 active, 0 flagged
+[listings] Salem: HTTP 403 — skipping
+[listings] Salem: 0 active, 0 flagged
+[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChXjX7iUY32jwXEBT1FJG'}
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
