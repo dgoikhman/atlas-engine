@@ -27,29 +27,29 @@
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] Pittsburgh: HTTP 403 — skipping
-[listings] Pittsburgh: 0 active, 0 flagged
-[listings] Wichita: HTTP 403 — skipping
-[listings] Wichita: 0 active, 0 flagged
-[listings] Lansing: HTTP 403 — skipping
-[listings] Lansing: 0 active, 0 flagged
-[listings] Punta Gorda: HTTP 403 — skipping
-[listings] Punta Gorda: 0 active, 0 flagged
-[listings] College Station: HTTP 403 — skipping
-[listings] College Station: 0 active, 0 flagged
-[listings] San Antonio: HTTP 403 — skipping
-[listings] San Antonio: 0 active, 0 flagged
-[listings] Panama City: HTTP 403 — skipping
-[listings] Panama City: 0 active, 0 flagged
-[listings] Fresno: HTTP 403 — skipping
-[listings] Fresno: 0 active, 0 flagged
-[listings] Merced: HTTP 403 — skipping
-[listings] Merced: 0 active, 0 flagged
-[listings] Fort Collins: HTTP 403 — skipping
-[listings] Fort Collins: 0 active, 0 flagged
-[listings] Salinas: HTTP 403 — skipping
-[listings] Salinas: 0 active, 0 flagged
-[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Cha1quJkaHoj6xnGJssTK'}
+[listings] Springfield: HTTP 403 — skipping
+[listings] Springfield: 0 active, 0 flagged
+[listings] Canton: HTTP 403 — skipping
+[listings] Canton: 0 active, 0 flagged
+[listings] Champaign: HTTP 403 — skipping
+[listings] Champaign: 0 active, 0 flagged
+[listings] Laredo: HTTP 403 — skipping
+[listings] Laredo: 0 active, 0 flagged
+[listings] Springfield: HTTP 403 — skipping
+[listings] Springfield: 0 active, 0 flagged
+[listings] Atlanta: HTTP 403 — skipping
+[listings] Atlanta: 0 active, 0 flagged
+[listings] Naples: HTTP 403 — skipping
+[listings] Naples: 0 active, 0 flagged
+[listings] Nashville: HTTP 403 — skipping
+[listings] Nashville: 0 active, 0 flagged
+[listings] Salt Lake City: HTTP 403 — skipping
+[listings] Salt Lake City: 0 active, 0 flagged
+[listings] Boulder: HTTP 403 — skipping
+[listings] Boulder: 0 active, 0 flagged
+[listings] Portland: HTTP 403 — skipping
+[listings] Portland: 0 active, 0 flagged
+[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chbyur7QDhHYWhDyittWT'}
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
