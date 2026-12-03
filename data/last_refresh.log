@@ -27,29 +27,29 @@
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] Springfield: HTTP 403 — skipping
-[listings] Springfield: 0 active, 0 flagged
-[listings] Canton: HTTP 403 — skipping
-[listings] Canton: 0 active, 0 flagged
-[listings] Champaign: HTTP 403 — skipping
-[listings] Champaign: 0 active, 0 flagged
-[listings] Laredo: HTTP 403 — skipping
-[listings] Laredo: 0 active, 0 flagged
-[listings] Springfield: HTTP 403 — skipping
-[listings] Springfield: 0 active, 0 flagged
-[listings] Atlanta: HTTP 403 — skipping
-[listings] Atlanta: 0 active, 0 flagged
-[listings] Naples: HTTP 403 — skipping
-[listings] Naples: 0 active, 0 flagged
-[listings] Nashville: HTTP 403 — skipping
-[listings] Nashville: 0 active, 0 flagged
-[listings] Salt Lake City: HTTP 403 — skipping
-[listings] Salt Lake City: 0 active, 0 flagged
-[listings] Boulder: HTTP 403 — skipping
-[listings] Boulder: 0 active, 0 flagged
-[listings] Portland: HTTP 403 — skipping
-[listings] Portland: 0 active, 0 flagged
-[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChcasV1vKgVJfVSxQ9q6j'}
+[listings] South Bend: HTTP 403 — skipping
+[listings] South Bend: 0 active, 0 flagged
+[listings] Duluth: HTTP 403 — skipping
+[listings] Duluth: 0 active, 0 flagged
+[listings] Waco: HTTP 403 — skipping
+[listings] Waco: 0 active, 0 flagged
+[listings] Greenville: HTTP 403 — skipping
+[listings] Greenville: 0 active, 0 flagged
+[listings] Tyler: HTTP 403 — skipping
+[listings] Tyler: 0 active, 0 flagged
+[listings] Deltona: HTTP 403 — skipping
+[listings] Deltona: 0 active, 0 flagged
+[listings] North Port: HTTP 403 — skipping
+[listings] North Port: 0 active, 0 flagged
+[listings] Manchester: HTTP 403 — skipping
+[listings] Manchester: 0 active, 0 flagged
+[listings] Raleigh: HTTP 403 — skipping
+[listings] Raleigh: 0 active, 0 flagged
+[listings] Urban Honolulu: HTTP 403 — skipping
+[listings] Urban Honolulu: 0 active, 0 flagged
+[listings] Santa Cruz: HTTP 403 — skipping
+[listings] Santa Cruz: 0 active, 0 flagged
+[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheqpPkaKJCdKfd8Dybrp'}
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
