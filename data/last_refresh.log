@@ -27,29 +27,29 @@
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] South Bend: HTTP 403 — skipping
-[listings] South Bend: 0 active, 0 flagged
-[listings] Duluth: HTTP 403 — skipping
-[listings] Duluth: 0 active, 0 flagged
-[listings] Waco: HTTP 403 — skipping
-[listings] Waco: 0 active, 0 flagged
-[listings] Greenville: HTTP 403 — skipping
-[listings] Greenville: 0 active, 0 flagged
-[listings] Tyler: HTTP 403 — skipping
-[listings] Tyler: 0 active, 0 flagged
-[listings] Deltona: HTTP 403 — skipping
-[listings] Deltona: 0 active, 0 flagged
-[listings] North Port: HTTP 403 — skipping
-[listings] North Port: 0 active, 0 flagged
-[listings] Manchester: HTTP 403 — skipping
-[listings] Manchester: 0 active, 0 flagged
-[listings] Raleigh: HTTP 403 — skipping
-[listings] Raleigh: 0 active, 0 flagged
-[listings] Urban Honolulu: HTTP 403 — skipping
-[listings] Urban Honolulu: 0 active, 0 flagged
-[listings] Santa Cruz: HTTP 403 — skipping
-[listings] Santa Cruz: 0 active, 0 flagged
-[why] generation stopped: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CheqpPkaKJCdKfd8Dybrp'}
+[listings] Topeka: HTTP 403 — skipping
+[listings] Topeka: 0 active, 0 flagged
+[listings] Akron: HTTP 403 — skipping
+[listings] Akron: 0 active, 0 flagged
+[listings] St. Louis: HTTP 403 — skipping
+[listings] St. Louis: 0 active, 0 flagged
+[listings] Miami: HTTP 403 — skipping
+[listings] Miami: 0 active, 0 flagged
+[listings] Buffalo: HTTP 403 — skipping
+[listings] Buffalo: 0 active, 0 flagged
+[listings] New Haven: HTTP 403 — skipping
+[listings] New Haven: 0 active, 0 flagged
+[listings] Rochester: HTTP 403 — skipping
+[listings] Rochester: 0 active, 0 flagged
+[listings] Albany: HTTP 403 — skipping
+[listings] Albany: 0 active, 0 flagged
+[listings] Yuba City: HTTP 403 — skipping
+[listings] Yuba City: 0 active, 0 flagged
+[listings] Yakima: HTTP 403 — skipping
+[listings] Yakima: 0 active, 0 flagged
+[listings] Bend: HTTP 403 — skipping
+[listings] Bend: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011ChhFK74jHXTswr4ZfANkh, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
