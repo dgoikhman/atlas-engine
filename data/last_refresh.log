@@ -6,7 +6,7 @@
 [census] ACS 2023 profile
 [census] ACS 2018 profile
 [done] context for 241 metros -> /home/runner/work/atlas-engine/atlas-engine/data/metro_context.csv
-[listings] scanning 22 metros (10 daily + 12 rotation of 232, cycle 21d)
+[listings] scanning 21 metros (10 daily + 11 rotation of 232, cycle 21d)
 [listings] Charleston: HTTP 403 — skipping
 [listings] Charleston: 0 active, 0 flagged
 [listings] Florence: HTTP 403 — skipping
@@ -27,35 +27,33 @@
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] Saginaw: HTTP 403 — skipping
-[listings] Saginaw: 0 active, 0 flagged
-[listings] Shreveport: HTTP 403 — skipping
-[listings] Shreveport: 0 active, 0 flagged
-[listings] Syracuse: HTTP 403 — skipping
-[listings] Syracuse: 0 active, 0 flagged
-[listings] Cedar Rapids: HTTP 403 — skipping
-[listings] Cedar Rapids: 0 active, 0 flagged
-[listings] Knoxville: HTTP 403 — skipping
-[listings] Knoxville: 0 active, 0 flagged
-[listings] Kansas City: HTTP 403 — skipping
-[listings] Kansas City: 0 active, 0 flagged
-[listings] Hartford: HTTP 403 — skipping
-[listings] Hartford: 0 active, 0 flagged
-[listings] Bakersfield: HTTP 403 — skipping
-[listings] Bakersfield: 0 active, 0 flagged
-[listings] Milwaukee: HTTP 403 — skipping
-[listings] Milwaukee: 0 active, 0 flagged
-[listings] Boston: HTTP 403 — skipping
-[listings] Boston: 0 active, 0 flagged
-[listings] San Luis Obispo: HTTP 403 — skipping
-[listings] San Luis Obispo: 0 active, 0 flagged
-[listings] San Francisco: HTTP 403 — skipping
-[listings] San Francisco: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011ChkzP1pqNkRZ6rLvSbJGs, path: /v1/messages, type: authentication_error)
+[listings] Brownsville: HTTP 403 — skipping
+[listings] Brownsville: 0 active, 0 flagged
+[listings] Joplin: HTTP 403 — skipping
+[listings] Joplin: 0 active, 0 flagged
+[listings] Johnson City: HTTP 403 — skipping
+[listings] Johnson City: 0 active, 0 flagged
+[listings] Longview: HTTP 403 — skipping
+[listings] Longview: 0 active, 0 flagged
+[listings] Muskegon: HTTP 403 — skipping
+[listings] Muskegon: 0 active, 0 flagged
+[listings] Houston: HTTP 403 — skipping
+[listings] Houston: 0 active, 0 flagged
+[listings] Columbus: HTTP 403 — skipping
+[listings] Columbus: 0 active, 0 flagged
+[listings] Hilton Head Island: HTTP 403 — skipping
+[listings] Hilton Head Island: 0 active, 0 flagged
+[listings] Asheville: HTTP 403 — skipping
+[listings] Asheville: 0 active, 0 flagged
+[listings] St. George: HTTP 403 — skipping
+[listings] St. George: 0 active, 0 flagged
+[listings] Eugene: HTTP 403 — skipping
+[listings] Eugene: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011ChoJLo6Qg9xqxp57rdHzT, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
-[listings] API calls this run: 22 (budget 70) — monthly pace ≈ 660
+[listings] API calls this run: 21 (budget 70) — monthly pace ≈ 630
 [assumable] AL: 147,085 gov-backed of 500,135 purchases 2019-21 (29.4%)
 [assumable] AK: 27,224 gov-backed of 69,077 purchases 2019-21 (39.4%)
 [assumable] AZ: 287,912 gov-backed of 1,271,422 purchases 2019-21 (22.6%)
