@@ -2,7 +2,7 @@
 [zillow:zori] trying https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_sa_month.csv
 [gazetteer] https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_cbsa_national.zip
 [gazetteer] 935 CBSA coordinates
-[done] 242 metros -> /home/runner/work/atlas-engine/atlas-engine/data/metros_live.csv (values 2026-10-31, rents 2026-10-31, growth vs 2021-10-31)
+[done] 242 metros -> /home/runner/work/atlas-engine/atlas-engine/data/metros_live.csv (values 2026-11-30, rents 2026-11-30, growth vs 2021-11-30)
 [census] ACS 2023 profile
 [census] ACS 2018 profile
 [done] context for 241 metros -> /home/runner/work/atlas-engine/atlas-engine/data/metro_context.csv
@@ -11,45 +11,45 @@
 [listings] Charleston: 0 active, 0 flagged
 [listings] Florence: HTTP 403 — skipping
 [listings] Florence: 0 active, 0 flagged
-[listings] Terre Haute: HTTP 403 — skipping
-[listings] Terre Haute: 0 active, 0 flagged
-[listings] Mobile: HTTP 403 — skipping
-[listings] Mobile: 0 active, 0 flagged
 [listings] Montgomery: HTTP 403 — skipping
 [listings] Montgomery: 0 active, 0 flagged
-[listings] Columbus: HTTP 403 — skipping
-[listings] Columbus: 0 active, 0 flagged
-[listings] Jackson: HTTP 403 — skipping
-[listings] Jackson: 0 active, 0 flagged
-[listings] Huntington: HTTP 403 — skipping
-[listings] Huntington: 0 active, 0 flagged
 [listings] Macon: HTTP 403 — skipping
 [listings] Macon: 0 active, 0 flagged
 [listings] Jackson: HTTP 403 — skipping
 [listings] Jackson: 0 active, 0 flagged
-[listings] Gulfport: HTTP 403 — skipping
-[listings] Gulfport: 0 active, 0 flagged
-[listings] Fort Smith: HTTP 403 — skipping
-[listings] Fort Smith: 0 active, 0 flagged
-[listings] Davenport: HTTP 403 — skipping
-[listings] Davenport: 0 active, 0 flagged
-[listings] Savannah: HTTP 403 — skipping
-[listings] Savannah: 0 active, 0 flagged
-[listings] Harrisburg: HTTP 403 — skipping
-[listings] Harrisburg: 0 active, 0 flagged
-[listings] Philadelphia: HTTP 403 — skipping
-[listings] Philadelphia: 0 active, 0 flagged
-[listings] Cape Coral: HTTP 403 — skipping
-[listings] Cape Coral: 0 active, 0 flagged
-[listings] Wilmington: HTTP 403 — skipping
-[listings] Wilmington: 0 active, 0 flagged
+[listings] Mobile: HTTP 403 — skipping
+[listings] Mobile: 0 active, 0 flagged
+[listings] Columbus: HTTP 403 — skipping
+[listings] Columbus: 0 active, 0 flagged
+[listings] Terre Haute: HTTP 403 — skipping
+[listings] Terre Haute: 0 active, 0 flagged
+[listings] Huntington: HTTP 403 — skipping
+[listings] Huntington: 0 active, 0 flagged
+[listings] Youngstown: HTTP 403 — skipping
+[listings] Youngstown: 0 active, 0 flagged
+[listings] Columbia: HTTP 403 — skipping
+[listings] Columbia: 0 active, 0 flagged
+[listings] Rockford: HTTP 403 — skipping
+[listings] Rockford: 0 active, 0 flagged
+[listings] Ocala: HTTP 403 — skipping
+[listings] Ocala: 0 active, 0 flagged
+[listings] Las Cruces: HTTP 403 — skipping
+[listings] Las Cruces: 0 active, 0 flagged
+[listings] Kalamazoo: HTTP 403 — skipping
+[listings] Kalamazoo: 0 active, 0 flagged
+[listings] Tampa: HTTP 403 — skipping
+[listings] Tampa: 0 active, 0 flagged
+[listings] Richmond: HTTP 403 — skipping
+[listings] Richmond: 0 active, 0 flagged
+[listings] Anchorage: HTTP 403 — skipping
+[listings] Anchorage: 0 active, 0 flagged
 [listings] Las Vegas: HTTP 403 — skipping
 [listings] Las Vegas: 0 active, 0 flagged
-[listings] Reno: HTTP 403 — skipping
-[listings] Reno: 0 active, 0 flagged
-[listings] Austin: HTTP 403 — skipping
-[listings] Austin: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011Ci3BSWrm3ZAFE9gdFAe84, path: /v1/messages, type: authentication_error)
+[listings] Yuba City: HTTP 403 — skipping
+[listings] Yuba City: 0 active, 0 flagged
+[listings] Bremerton: HTTP 403 — skipping
+[listings] Bremerton: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011Ci4oxCisvMdtCrVEqwHcg, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
