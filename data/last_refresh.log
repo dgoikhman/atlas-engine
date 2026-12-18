@@ -27,29 +27,29 @@
 [listings] Huntington: 0 active, 0 flagged
 [listings] Youngstown: HTTP 403 — skipping
 [listings] Youngstown: 0 active, 0 flagged
-[listings] Pittsburgh: HTTP 403 — skipping
-[listings] Pittsburgh: 0 active, 0 flagged
-[listings] Joplin: HTTP 403 — skipping
-[listings] Joplin: 0 active, 0 flagged
-[listings] Birmingham: HTTP 403 — skipping
-[listings] Birmingham: 0 active, 0 flagged
-[listings] Elkhart: HTTP 403 — skipping
-[listings] Elkhart: 0 active, 0 flagged
-[listings] Harrisburg: HTTP 403 — skipping
-[listings] Harrisburg: 0 active, 0 flagged
-[listings] Philadelphia: HTTP 403 — skipping
-[listings] Philadelphia: 0 active, 0 flagged
-[listings] El Centro: HTTP 403 — skipping
-[listings] El Centro: 0 active, 0 flagged
-[listings] Visalia: HTTP 403 — skipping
-[listings] Visalia: 0 active, 0 flagged
-[listings] Dallas: HTTP 403 — skipping
-[listings] Dallas: 0 active, 0 flagged
-[listings] Medford: HTTP 403 — skipping
-[listings] Medford: 0 active, 0 flagged
-[listings] Austin: HTTP 403 — skipping
-[listings] Austin: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011Ci7fDdJ8S8cYhH876CCg6, path: /v1/messages, type: authentication_error)
+[listings] Kingsport: HTTP 403 — skipping
+[listings] Kingsport: 0 active, 0 flagged
+[listings] Lubbock: HTTP 403 — skipping
+[listings] Lubbock: 0 active, 0 flagged
+[listings] Evansville: HTTP 403 — skipping
+[listings] Evansville: 0 active, 0 flagged
+[listings] Baton Rouge: HTTP 403 — skipping
+[listings] Baton Rouge: 0 active, 0 flagged
+[listings] Allentown: HTTP 403 — skipping
+[listings] Allentown: 0 active, 0 flagged
+[listings] Hagerstown: HTTP 403 — skipping
+[listings] Hagerstown: 0 active, 0 flagged
+[listings] Rochester: HTTP 403 — skipping
+[listings] Rochester: 0 active, 0 flagged
+[listings] Portland: HTTP 403 — skipping
+[listings] Portland: 0 active, 0 flagged
+[listings] Crestview: HTTP 403 — skipping
+[listings] Crestview: 0 active, 0 flagged
+[listings] Olympia: HTTP 403 — skipping
+[listings] Olympia: 0 active, 0 flagged
+[listings] Chico: HTTP 403 — skipping
+[listings] Chico: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011Ci9X1X3ar1HBQxXyu9bGB, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
