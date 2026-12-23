@@ -27,29 +27,29 @@
 [listings] Huntington: 0 active, 0 flagged
 [listings] Youngstown: HTTP 403 — skipping
 [listings] Youngstown: 0 active, 0 flagged
-[listings] Beaumont: HTTP 403 — skipping
-[listings] Beaumont: 0 active, 0 flagged
-[listings] Canton: HTTP 403 — skipping
-[listings] Canton: 0 active, 0 flagged
-[listings] Greensboro: HTTP 403 — skipping
-[listings] Greensboro: 0 active, 0 flagged
-[listings] Pensacola: HTTP 403 — skipping
-[listings] Pensacola: 0 active, 0 flagged
-[listings] Myrtle Beach: HTTP 403 — skipping
-[listings] Myrtle Beach: 0 active, 0 flagged
-[listings] Racine: HTTP 403 — skipping
-[listings] Racine: 0 active, 0 flagged
-[listings] Charlotte: HTTP 403 — skipping
-[listings] Charlotte: 0 active, 0 flagged
-[listings] Durham: HTTP 403 — skipping
-[listings] Durham: 0 active, 0 flagged
-[listings] Boston: HTTP 403 — skipping
-[listings] Boston: 0 active, 0 flagged
-[listings] Urban Honolulu: HTTP 403 — skipping
-[listings] Urban Honolulu: 0 active, 0 flagged
-[listings] Sacramento: HTTP 403 — skipping
-[listings] Sacramento: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011CiHBrn5GxySPPynpcNbbJ, path: /v1/messages, type: authentication_error)
+[listings] Hickory: HTTP 403 — skipping
+[listings] Hickory: 0 active, 0 flagged
+[listings] Syracuse: HTTP 403 — skipping
+[listings] Syracuse: 0 active, 0 flagged
+[listings] Erie: HTTP 403 — skipping
+[listings] Erie: 0 active, 0 flagged
+[listings] College Station: HTTP 403 — skipping
+[listings] College Station: 0 active, 0 flagged
+[listings] Tyler: HTTP 403 — skipping
+[listings] Tyler: 0 active, 0 flagged
+[listings] Deltona: HTTP 403 — skipping
+[listings] Deltona: 0 active, 0 flagged
+[listings] Burlington: HTTP 403 — skipping
+[listings] Burlington: 0 active, 0 flagged
+[listings] Milwaukee: HTTP 403 — skipping
+[listings] Milwaukee: 0 active, 0 flagged
+[listings] Ogden: HTTP 403 — skipping
+[listings] Ogden: 0 active, 0 flagged
+[listings] Kennewick: HTTP 403 — skipping
+[listings] Kennewick: 0 active, 0 flagged
+[listings] Portland: HTTP 403 — skipping
+[listings] Portland: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011CiK59QNj5Rec9qSGb7eeC, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
