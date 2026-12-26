@@ -27,29 +27,29 @@
 [listings] Huntington: 0 active, 0 flagged
 [listings] Youngstown: HTTP 403 — skipping
 [listings] Youngstown: 0 active, 0 flagged
-[listings] Fayetteville: HTTP 403 — skipping
-[listings] Fayetteville: 0 active, 0 flagged
-[listings] Akron: HTTP 403 — skipping
-[listings] Akron: 0 active, 0 flagged
-[listings] Cedar Rapids: HTTP 403 — skipping
-[listings] Cedar Rapids: 0 active, 0 flagged
-[listings] Punta Gorda: HTTP 403 — skipping
-[listings] Punta Gorda: 0 active, 0 flagged
-[listings] Buffalo: HTTP 403 — skipping
-[listings] Buffalo: 0 active, 0 flagged
-[listings] Omaha: HTTP 403 — skipping
-[listings] Omaha: 0 active, 0 flagged
-[listings] Naples: HTTP 403 — skipping
-[listings] Naples: 0 active, 0 flagged
-[listings] Nashville: HTTP 403 — skipping
-[listings] Nashville: 0 active, 0 flagged
-[listings] Provo: HTTP 403 — skipping
-[listings] Provo: 0 active, 0 flagged
-[listings] Vallejo: HTTP 403 — skipping
-[listings] Vallejo: 0 active, 0 flagged
-[listings] Bend: HTTP 403 — skipping
-[listings] Bend: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011CiNqfUuoKojDYswN6FKfW, path: /v1/messages, type: authentication_error)
+[listings] Shreveport: HTTP 403 — skipping
+[listings] Shreveport: 0 active, 0 flagged
+[listings] Flint: HTTP 403 — skipping
+[listings] Flint: 0 active, 0 flagged
+[listings] St. Louis: HTTP 403 — skipping
+[listings] St. Louis: 0 active, 0 flagged
+[listings] Greenville: HTTP 403 — skipping
+[listings] Greenville: 0 active, 0 flagged
+[listings] Columbia: HTTP 403 — skipping
+[listings] Columbia: 0 active, 0 flagged
+[listings] Hartford: HTTP 403 — skipping
+[listings] Hartford: 0 active, 0 flagged
+[listings] Baltimore: HTTP 403 — skipping
+[listings] Baltimore: 0 active, 0 flagged
+[listings] Albany: HTTP 403 — skipping
+[listings] Albany: 0 active, 0 flagged
+[listings] Boise City: HTTP 403 — skipping
+[listings] Boise City: 0 active, 0 flagged
+[listings] San Luis Obispo: HTTP 403 — skipping
+[listings] San Luis Obispo: 0 active, 0 flagged
+[listings] Santa Rosa: HTTP 403 — skipping
+[listings] Santa Rosa: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011CiQgBNCQA9LbxwTQwBd9R, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
