@@ -100,29 +100,29 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.census.gov', port
 [listings] Huntington: 0 active, 0 flagged
 [listings] Youngstown: HTTP 403 — skipping
 [listings] Youngstown: 0 active, 0 flagged
-[listings] Brownsville: HTTP 403 — skipping
-[listings] Brownsville: 0 active, 0 flagged
-[listings] Lafayette: HTTP 403 — skipping
-[listings] Lafayette: 0 active, 0 flagged
-[listings] Jacksonville: HTTP 403 — skipping
-[listings] Jacksonville: 0 active, 0 flagged
-[listings] Indianapolis: HTTP 403 — skipping
-[listings] Indianapolis: 0 active, 0 flagged
-[listings] Reading: HTTP 403 — skipping
-[listings] Reading: 0 active, 0 flagged
-[listings] Grand Rapids: HTTP 403 — skipping
-[listings] Grand Rapids: 0 active, 0 flagged
-[listings] Des Moines: HTTP 403 — skipping
-[listings] Des Moines: 0 active, 0 flagged
-[listings] Jacksonville: HTTP 403 — skipping
-[listings] Jacksonville: 0 active, 0 flagged
-[listings] Providence: HTTP 403 — skipping
-[listings] Providence: 0 active, 0 flagged
-[listings] Barnstable Town: HTTP 403 — skipping
-[listings] Barnstable Town: 0 active, 0 flagged
-[listings] Redding: HTTP 403 — skipping
-[listings] Redding: 0 active, 0 flagged
-[why] generation stopped: 401 invalid x-api-key (request_id: req_011CiaGnyo1o9wRVmmo2fDbo, path: /v1/messages, type: authentication_error)
+[listings] Warner Robins: HTTP 403 — skipping
+[listings] Warner Robins: 0 active, 0 flagged
+[listings] Scranton: HTTP 403 — skipping
+[listings] Scranton: 0 active, 0 flagged
+[listings] Davenport: HTTP 403 — skipping
+[listings] Davenport: 0 active, 0 flagged
+[listings] New Orleans: HTTP 403 — skipping
+[listings] New Orleans: 0 active, 0 flagged
+[listings] Tallahassee: HTTP 403 — skipping
+[listings] Tallahassee: 0 active, 0 flagged
+[listings] Dover: HTTP 403 — skipping
+[listings] Dover: 0 active, 0 flagged
+[listings] Lincoln: HTTP 403 — skipping
+[listings] Lincoln: 0 active, 0 flagged
+[listings] Hilo: HTTP 403 — skipping
+[listings] Hilo: 0 active, 0 flagged
+[listings] Billings: HTTP 403 — skipping
+[listings] Billings: 0 active, 0 flagged
+[listings] Stockton: HTTP 403 — skipping
+[listings] Stockton: 0 active, 0 flagged
+[listings] Bellingham: HTTP 403 — skipping
+[listings] Bellingham: 0 active, 0 flagged
+[why] generation stopped: 401 invalid x-api-key (request_id: req_011CibquEGQtPx23jfWiwvfW, path: /v1/messages, type: authentication_error)
 [why] narratives: 1411 cached, 80 written this run
 [assume] superstar flags: 0 (dormant — no lien-data key; seller/agent confirmations only)
 [listings] flagged 0 Star Opportunities across 236 metros -> /home/runner/work/atlas-engine/atlas-engine/data/star_opportunities.json
